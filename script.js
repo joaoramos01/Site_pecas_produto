@@ -134,7 +134,7 @@ const defaultCars = [
 
 const defaultCleaning = [
     {
-        id: 301,
+        id: 101,
         name: "Cera Líquida Blend Spray",
         image: "https://www.vonixx.com.br/wp-content/uploads/2023/07/blend_spray-removebg-preview.png",
         storeName: "Loja Oficial da Vonixx",
@@ -142,7 +142,7 @@ const defaultCleaning = [
         notes: "A Blend Ceramic & Carnaúba Spray Wax é uma cera híbrida com SiO₂ e carnaúba tipo 1, que protege a pintura, proporciona brilho intenso e efeito hidrorrepelente, com proteção de até 4 meses."
     },
     {
-        id: 302,
+        id: 102,
         name: "Restaurax Vonixx Restaurador de Plástico",
         image: "https://http2.mlstatic.com/D_NQ_NP_2X_955536-MLA99439300758_112025-F.webp",
         storeName: "Mercado Livre",
@@ -150,7 +150,7 @@ const defaultCleaning = [
         notes: "O Restaurax da Vonixx renova e protege plásticos automotivos, devolvendo o brilho e a aparência de novo. Sua fórmula protege contra o desgaste do tempo, evita a degradação e não acumula poeira. Fácil de aplicar!"
     },
     {
-        id: 303,
+        id: 103,
         name: "Sintra Fast Vonixx",
         image: "https://www.vonixx.com.br/wp-content/uploads/2023/07/sintra-fast.png",
         storeName: "Amazon",
@@ -158,12 +158,20 @@ const defaultCleaning = [
         notes: "O Sintra Fast da Vonixx remove sujeiras, manchas e odores do interior do carro de forma rápida e prática, deixando o ambiente limpo, agradável e com aroma fresco."
     },
     {
-        id: 304,
+        id: 104,
         name: "V-Floc Vonixx 1.5L",
         image: "https://m.media-amazon.com/images/I/611D0eN+XxL._AC_SL1500_.jpg",
         storeName: "Amazon",
         storeLink: "https://www.amazon.com.br/vonixx-2011004-V-FLOC-1-5L/dp/B07YM4MJ3K/ref=asc_df_B07YM4MJ3K?mcid=6359388793ec32769001ae24efb5577d&tag=googleshopp00-20&linkCode=df0&hvadid=709857391344&hvpos=&hvnetw=g&hvrand=3075510046698106115&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9102226&hvtargid=pla-892341783106&psc=1&hvocijid=3075510046698106115-B07YM4MJ3K-&hvexpln=0&language=pt_BR",
         notes: "Shampoo automotivo de pH neutro com alto poder de lubrificação e limpeza suave, ideal para lavagem sem agredir ceras, selantes ou vitrificadores."
+    },
+    {
+        id: 105,
+        name: "Vintex Pretinho Pneu - 500ml Preto",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_876485-MLA109392310029_032026-F.webp",
+        storeName: "Mercado Livre",
+        storeLink: "https://www.mercadolivre.com.br/finalizador-pneu-pretinho-vintex-brilho-intenso-500ml-preto/p/MLB65689146?pdp_filters=item_id%3AMLB5651964276&from=gshop&matt_tool=62061066&matt_word=&matt_source=google&matt_campaign_id=22090193924&matt_ad_group_id=197094160491&matt_match_type=&matt_network=g&matt_device=c&matt_creative=792355616088&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735128188&matt_product_id=MLB65689146-product&matt_product_partition_id=2495447566929&matt_target_id=pla-2495447566929&cq_src=google_ads&cq_cmp=22090193924&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090193924&gbraid=0AAAAAD93qcB5vOvxwKsCzBOlKRqpjfARl&gclid=CjwKCAiAoL_YBhAnEiwADSU8EuuevAh7Mobvo-D4YYb5q3WGScJFCiK_mCVEF7NBqhWqLK0hwSQOThoCkKoQAvD_BwE",
+        notes: "Pretinho para pneu muito bom, com uma ótima qualidade e proporciona um bilho intenso no pneu."
     }
 ];
 
@@ -395,7 +403,7 @@ function renderCleaningProducts() {
                 <div class="h-44 rounded-xl overflow-hidden mb-3 bg-slate-950">
                     <img src="${item.image}" alt="${item.name}" class="w-full h-full object-contain bg-slate-950">
                 </div>
-                <h4 class="font-bold text-white text-base mb-1">${item.name}</h4>
+                <h4 class="font-bold text-white text-base mb-1">${item.name}</h4> 
                 ${item.notes ? `<p class="text-xs text-slate-400 mb-3">${item.notes}</p>` : ""}
             </div>
             <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between">
